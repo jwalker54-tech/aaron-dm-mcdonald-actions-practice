@@ -9,9 +9,9 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
+    bucket       = "terraform-datafile-2026-doc-01-jw"
     key          = "actions/state"
-    region       = "us-east-2"
+    region       = "us-east-1"
     use_lockfile = true
     encrypt      = true
   }
